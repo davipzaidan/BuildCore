@@ -58,5 +58,5 @@ The application also includes account management and an administration panel for
 - **Data** — SQLAlchemy, SQLite for local development, and Alembic for schema migrations
 
 ## Project report
-[Full project report (PDF, in Portuguese)](docs/buildcore-project-report.pdf)
+[Full project report (PDF, in Portuguese)](docs/buildcore_project_report.pdf)
 
